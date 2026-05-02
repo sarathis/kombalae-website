@@ -1,0 +1,63 @@
+/* 🌊 Blue gradient navbar */
+.custom-navbar {
+  background: linear-gradient(135deg, #0d6efd, #0a58ca);
+  padding: 12px 0;
+}
+
+/* Brand */
+.brand-text {
+  font-weight: bold;
+  font-size: 22px;
+  color: white !important;
+  letter-spacing: 0.5px;
+}
+
+/* Links */
+.nav-link {
+  color: rgba(255, 255, 255, 0.85) !important;
+  margin-left: 15px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+/* Underline animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #ffd700;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active link */
+.active-link {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.active-link::after {
+  width: 100%;
+}
+
+/* Mobile toggle icon white */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
